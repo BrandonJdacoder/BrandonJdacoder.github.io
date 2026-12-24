@@ -1,12 +1,179 @@
-# Portfolio Home Base
+<!DOCTYPE html>
+<!--
+  DOCTYPE tells the browser this is a modern HTML5 document.
+  Everything on a webpage lives inside <html> ... </html>.
+-->
+<html lang="en">
+<head>
+  <!-- The <head> holds settings & metadata (not visible on the page itself). -->
+  <meta charset="UTF-8" />
+  <!-- Makes the site scale properly on phones and tablets. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- The text shown in the browser tab. -->
+  <title>Brandon Jennings | Cybersecurity &amp; Web Portfolio</title>
+  <!-- Connects this HTML file to our CSS stylesheet for colors & layout. -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Everything inside <body> is visible to visitors. -->
 
-My personal website built with plain **HTML** and **CSS** to track my journey in cybersecurity, networking, web development, and (eventually) mobile apps.
+  <!-- TOP NAVIGATION BAR -->
+  <header class="site-header">
+    <nav class="container nav-bar" aria-label="Primary navigation">
+      <a class="brand" href="#top">&gt;_ BrandonJdacoder</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#learning">Learning</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-## Files
-- `index.html` — The structure and text of the website.
-- `style.css` — The colors, fonts, spacing, and responsive layout.
+  <!-- MAIN PAGE CONTENT -->
+  <main id="top">
 
-## Live Site & Next Steps
-1. Create a **public** GitHub repository named `BrandonJdacoder.github.io`.
-2. Upload `index.html`, `style.css`, and `README.md`.
-3. Visit `https://BrandonJdacoder.github.io` — GitHub Pages publishes it automatically!
+    <!-- HERO SECTION (First thing visitors see) -->
+    <section class="hero container">
+      <p class="eyebrow">// Home Base &bull; Cybersecurity Student</p>
+      <h1>Hi, I'm <span class="accent">Brandon Jennings</span>.</h1>
+      <p class="hero-subtitle">
+        I'm studying cybersecurity and networking while learning how to build
+        websites and apps from the ground up. This is my home base for tracking
+        my projects and progress.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">See My Projects</a>
+        <a class="btn btn-secondary" href="https://github.com/BrandonJdacoder" target="_blank" rel="noopener noreferrer">
+          Visit My GitHub
+        </a>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section container">
+      <h2>About Me</h2>
+      <div class="card">
+        <p>
+          I'm currently a student focused on <strong>cybersecurity and computer networks</strong>.
+          I believe one of the best ways to learn how to protect websites and apps
+          is to build them myself first.
+        </p>
+        <p>
+          This site is coded by hand with plain <strong>HTML</strong> and <strong>CSS</strong>
+          and hosted for free on <strong>GitHub Pages</strong>. As I learn more
+          JavaScript, Linux, networking, and mobile development, I'll keep adding to it.
+        </p>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section container">
+      <h2>Projects</h2>
+      <p class="section-intro">
+        Things I've built (and what I'm planning to build next).
+      </p>
+
+      <div class="project-grid">
+        <!-- Project Card 1 -->
+        <article class="card project-card">
+          <div class="card-top">
+            <span class="status status-live">Live</span>
+            <span class="tag">HTML &bull; CSS</span>
+          </div>
+          <h3>Portfolio Home Base</h3>
+          <p>
+            My very first website, built from scratch to introduce myself and
+            host my growing collection of web and security projects.
+          </p>
+          <a class="card-link" href="https://github.com/BrandonJdacoder/BrandonJdacoder.github.io" target="_blank" rel="noopener noreferrer">
+            View Source &rarr;
+          </a>
+        </article>
+
+        <!-- Project Card 2 -->
+        <article class="card project-card">
+          <div class="card-top">
+            <span class="status status-planned">Coming Soon</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <h3>Password Strength Checker</h3>
+          <p>
+            A browser-based tool that scores password strength locally (nothing
+            sent over the internet) and explains how to make passwords safer.
+          </p>
+        </article>
+
+        <!-- Project Card 3 -->
+        <article class="card project-card">
+          <div class="card-top">
+            <span class="status status-planned">Coming Soon</span>
+            <span class="tag">Security</span>
+          </div>
+          <h3>Phishing Spotter Quiz</h3>
+          <p>
+            An interactive quiz with sample emails that helps people practice
+            spotting suspicious links, urgency tactics, and spoofed senders.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- LEARNING ROADMAP SECTION -->
+    <section id="learning" class="section container">
+      <h2>Currently Learning</h2>
+      <div class="skills-grid">
+        <div class="card">
+          <h3>Web Development</h3>
+          <ul class="clean-list">
+            <li>HTML5 (page structure)</li>
+            <li>CSS3 (styling &amp; layout)</li>
+            <li>Git &amp; GitHub Pages</li>
+            <li>JavaScript (up next!)</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Networks &amp; Security</h3>
+          <ul class="clean-list">
+            <li>Terminal basics (zsh / bash)</li>
+            <li>IP addresses, DNS &amp; ports</li>
+            <li>HTTP vs. HTTPS</li>
+            <li>Python scripting (later)</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Future Goal: Mobile</h3>
+          <ul class="clean-list">
+            <li>iOS &amp; Android apps</li>
+            <li>React Native (uses JS!)</li>
+            <li>Mobile app security basics</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section container">
+      <h2>Contact</h2>
+      <div class="card contact-card">
+        <p>
+          Want to connect, share a study tip, or check out my code?
+        </p>
+        <div class="contact-links">
+          <a href="https://github.com/BrandonJdacoder" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Brandon Jennings &bull; Built with HTML &amp; CSS</p>
+    </div>
+  </footer>
+</body>
+</html>
