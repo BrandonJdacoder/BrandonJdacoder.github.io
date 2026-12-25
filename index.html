@@ -1,30 +1,35 @@
 <!DOCTYPE html>
 <!--
-  DOCTYPE tells the browser this is a modern HTML5 document.
-  Everything on a webpage lives inside <html> ... </html>.
+  index.html — The structure and text of Brandon Jennings' portfolio.
+  Built with plain HTML5 & CSS3 (with help from Google's Antigravity AI tool).
 -->
 <html lang="en">
 <head>
-  <!-- The <head> holds settings & metadata (not visible on the page itself). -->
+  <!-- Behind-the-scenes metadata (not shown directly on the page) -->
   <meta charset="UTF-8" />
-  <!-- Makes the site scale properly on phones and tablets. -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- The text shown in the browser tab. -->
-  <title>Brandon Jennings | Cybersecurity &amp; Web Portfolio</title>
-  <!-- Connects this HTML file to our CSS stylesheet for colors & layout. -->
+  <title>Brandon Jennings | Cybersecurity Student &amp; Aspiring IT Professional</title>
+  <meta
+    name="description"
+    content="Portfolio of Brandon Jennings — customer support professional, Community College of Baltimore County cybersecurity student (Spring 2028), and CompTIA Network+ candidate building hands-on IT, networking, and web projects."
+  />
+  <!-- Links this HTML file to style.css for colors, fonts, and layout -->
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Everything inside <body> is visible to visitors. -->
+  <!-- Subtle background accent glow (pure CSS, decorative only) -->
+  <div class="bg-glow" aria-hidden="true"></div>
 
   <!-- TOP NAVIGATION BAR -->
   <header class="site-header">
     <nav class="container nav-bar" aria-label="Primary navigation">
-      <a class="brand" href="#top">&gt;_ BrandonJdacoder</a>
+      <a class="brand" href="#top">
+        <span class="brand-prompt" aria-hidden="true">&gt;_</span> BrandonJdacoder
+      </a>
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
-        <li><a href="#learning">Learning</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -33,136 +38,264 @@
   <!-- MAIN PAGE CONTENT -->
   <main id="top">
 
-    <!-- HERO SECTION (First thing visitors see) -->
+    <!-- HERO SECTION (First impression for recruiters) -->
     <section class="hero container">
-      <p class="eyebrow">// Home Base &bull; Cybersecurity Student</p>
-      <h1>Hi, I'm <span class="accent">Brandon Jennings</span>.</h1>
-      <p class="hero-subtitle">
-        I'm studying cybersecurity and networking while learning how to build
-        websites and apps from the ground up. This is my home base for tracking
-        my projects and progress.
+      <p class="status-banner">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        Open to Entry-Level IT, Help Desk &amp; Network Tech Roles
       </p>
+
+      <h1>Hi, I'm <span class="accent">Brandon Jennings</span>.</h1>
+
+      <p class="hero-subtitle">
+        I work in customer support helping people get back into their accounts
+        every day, while studying <strong>Cybersecurity at Community College of Baltimore County</strong> and
+        preparing for <strong>CompTIA Network+</strong>. I'm building practical
+        projects to bridge real-world support with networking, security, and web
+        fundamentals.
+      </p>
+
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#projects">See My Projects</a>
-        <a class="btn btn-secondary" href="https://github.com/BrandonJdacoder" target="_blank" rel="noopener noreferrer">
-          Visit My GitHub
+        <a class="btn btn-primary" href="#projects">View Projects</a>
+        <a
+          class="btn btn-secondary"
+          href="https://www.linkedin.com/in/brandon-jennings-40610a20a/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn
+        </a>
+        <a
+          class="btn btn-ghost"
+          href="https://github.com/BrandonJdacoder"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub &rarr;
         </a>
       </div>
+
+      <!-- Quick recruiter highlights strip -->
+      <ul class="highlight-strip" aria-label="Key highlights">
+        <li><span class="highlight-label">Degree</span> Cybersecurity A.A., Community College of Baltimore County &bull; Spring 2028</li>
+        <li><span class="highlight-label">Cert Prep</span> CompTIA Network+</li>
+        <li><span class="highlight-label">Current Role</span> Customer Support &amp; Account Recovery</li>
+      </ul>
     </section>
 
-    <!-- ABOUT SECTION -->
+    <!-- 01. ABOUT SECTION (Two-column layout: story + quick facts) -->
     <section id="about" class="section container">
-      <h2>About Me</h2>
-      <div class="card">
-        <p>
-          I'm currently a student focused on <strong>cybersecurity and computer networks</strong>.
-          I believe one of the best ways to learn how to protect websites and apps
-          is to build them myself first.
-        </p>
-        <p>
-          This site is coded by hand with plain <strong>HTML</strong> and <strong>CSS</strong>
-          and hosted for free on <strong>GitHub Pages</strong>. As I learn more
-          JavaScript, Linux, networking, and mobile development, I'll keep adding to it.
-        </p>
+      <div class="section-heading">
+        <span class="section-num">01</span>
+        <h2>About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="card about-story">
+          <p>
+            In my day-to-day customer support role, I help people troubleshoot
+            issues and regain access to their accounts calmly and clearly. That
+            experience showed me how much I enjoy solving technical problems and
+            being a dependable teammate people can count on.
+          </p>
+          <p>
+            I'm now studying <strong>cybersecurity and networking at Community College of Baltimore County</strong>
+            (expected graduation <strong>Spring 2028</strong>) and preparing for
+            my <strong>CompTIA Network+</strong> certification, with the goal of
+            stepping into an entry-level <strong>Help Desk</strong>,
+            <strong>Network Technician</strong>, or <strong>IT Support</strong>
+            role &mdash; and I'm also open to junior HTML/web opportunities.
+          </p>
+          <p>
+            This portfolio is step one of building in public. I built it with
+            plain <strong>HTML</strong> and <strong>CSS</strong>, with guidance
+            from <strong>Google's Antigravity AI tool</strong>, and published it
+            through <strong>GitHub Pages</strong> using Git over SSH so I can
+            keep learning and improving it right out in the open.
+          </p>
+        </div>
+
+        <!-- Scannable recruiter snapshot -->
+        <aside class="card facts-card" aria-label="At a glance">
+          <h3 class="facts-title">At a Glance</h3>
+          <dl class="facts-list">
+            <div class="fact-row">
+              <dt>Education</dt>
+              <dd>Cybersecurity A.A., Community College of Baltimore County<br /><span class="muted-note">Expected Spring 2028</span></dd>
+            </div>
+            <div class="fact-row">
+              <dt>Certification</dt>
+              <dd>CompTIA Network+<br /><span class="amber-note">In progress</span></dd>
+            </div>
+            <div class="fact-row">
+              <dt>Experience</dt>
+              <dd>Customer Support &amp; Account Recovery</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Target Roles</dt>
+              <dd>Help Desk, Network Technician, IT Teams, Entry-Level HTML</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Stack &amp; Tools</dt>
+              <dd>HTML5, CSS3, Git, SSH, zsh, GitHub Pages</dd>
+            </div>
+          </dl>
+        </aside>
       </div>
     </section>
 
-    <!-- PROJECTS SECTION -->
+    <!-- 02. PROJECTS SECTION -->
     <section id="projects" class="section container">
-      <h2>Projects</h2>
+      <div class="section-heading">
+        <span class="section-num">02</span>
+        <h2>Projects</h2>
+      </div>
       <p class="section-intro">
-        Things I've built (and what I'm planning to build next).
+        What's live today and the security-focused tools I'm building next.
       </p>
 
       <div class="project-grid">
-        <!-- Project Card 1 -->
-        <article class="card project-card">
+        <!-- Project Card 1 (Live) -->
+        <article class="card project-card project-featured">
           <div class="card-top">
-            <span class="status status-live">Live</span>
-            <span class="tag">HTML &bull; CSS</span>
+            <span class="status status-live">
+              <span class="dot dot-live" aria-hidden="true"></span> Live
+            </span>
+            <span class="tag">HTML &bull; CSS &bull; Git</span>
           </div>
           <h3>Portfolio Home Base</h3>
           <p>
-            My very first website, built from scratch to introduce myself and
-            host my growing collection of web and security projects.
+            My first published website &mdash; built with HTML and CSS (with help
+            from Google's Antigravity AI tool) and deployed via GitHub Pages.
           </p>
-          <a class="card-link" href="https://github.com/BrandonJdacoder/BrandonJdacoder.github.io" target="_blank" rel="noopener noreferrer">
-            View Source &rarr;
+          <ul class="mini-highlights">
+            <li>Zero frameworks or trackers</li>
+            <li>Responsive mobile &amp; desktop layout</li>
+            <li>Pushed over SSH with a privacy-hardened Git config</li>
+          </ul>
+          <a
+            class="card-link"
+            href="https://github.com/BrandonJdacoder/BrandonJdacoder.github.io"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View Source on GitHub &rarr;
           </a>
         </article>
 
-        <!-- Project Card 2 -->
+        <!-- Project Card 2 (Next Up) -->
         <article class="card project-card">
           <div class="card-top">
-            <span class="status status-planned">Coming Soon</span>
-            <span class="tag">JavaScript</span>
+            <span class="status status-next">Next Up</span>
+            <span class="tag">JavaScript &bull; Security</span>
           </div>
           <h3>Password Strength Checker</h3>
           <p>
             A browser-based tool that scores password strength locally (nothing
-            sent over the internet) and explains how to make passwords safer.
+            sent over the internet) and explains how to build stronger, safer
+            passwords.
           </p>
+          <ul class="mini-highlights">
+            <li>Client-side only for user privacy</li>
+            <li>Clear feedback on length &amp; patterns</li>
+          </ul>
         </article>
 
-        <!-- Project Card 3 -->
+        <!-- Project Card 3 (Next Up) -->
         <article class="card project-card">
           <div class="card-top">
-            <span class="status status-planned">Coming Soon</span>
-            <span class="tag">Security</span>
+            <span class="status status-next">Next Up</span>
+            <span class="tag">JavaScript &bull; Awareness</span>
           </div>
           <h3>Phishing Spotter Quiz</h3>
           <p>
-            An interactive quiz with sample emails that helps people practice
-            spotting suspicious links, urgency tactics, and spoofed senders.
+            An interactive quiz with realistic sample emails that helps people
+            practice spotting suspicious links, urgency tactics, and spoofed
+            senders.
           </p>
+          <ul class="mini-highlights">
+            <li>Hands-on user security awareness</li>
+            <li>Instant explanations for each red flag</li>
+          </ul>
         </article>
       </div>
     </section>
 
-    <!-- LEARNING ROADMAP SECTION -->
-    <section id="learning" class="section container">
-      <h2>Currently Learning</h2>
+    <!-- 03. SKILLS & LEARNING ROADMAP SECTION -->
+    <section id="skills" class="section container">
+      <div class="section-heading">
+        <span class="section-num">03</span>
+        <h2>Skills &amp; Currently Learning</h2>
+      </div>
+      <p class="section-intro">
+        Real strengths I bring today alongside the technical stack I'm actively building.
+      </p>
+
       <div class="skills-grid">
         <div class="card">
-          <h3>Web Development</h3>
+          <h3>IT Support &amp; Networking</h3>
           <ul class="clean-list">
-            <li>HTML5 (page structure)</li>
-            <li>CSS3 (styling &amp; layout)</li>
-            <li>Git &amp; GitHub Pages</li>
-            <li>JavaScript (up next!)</li>
+            <li>Customer support &amp; account recovery</li>
+            <li>Clear, patient troubleshooting</li>
+            <li>CompTIA Network+ exam prep</li>
+            <li>IP addressing, DNS, ports &amp; HTTP/HTTPS</li>
           </ul>
         </div>
 
         <div class="card">
-          <h3>Networks &amp; Security</h3>
+          <h3>Web &amp; Developer Workflow</h3>
           <ul class="clean-list">
-            <li>Terminal basics (zsh / bash)</li>
-            <li>IP addresses, DNS &amp; ports</li>
-            <li>HTTP vs. HTTPS</li>
-            <li>Python scripting (later)</li>
+            <li>HTML5 (semantic page structure)</li>
+            <li>CSS3 (responsive Grid &amp; Flexbox)</li>
+            <li>Git version control &amp; GitHub Pages</li>
+            <li>SSH key auth (<code>ed25519</code>) &amp; macOS <code>zsh</code></li>
           </ul>
         </div>
 
         <div class="card">
-          <h3>Future Goal: Mobile</h3>
+          <h3>Security &amp; Next Goals</h3>
           <ul class="clean-list">
-            <li>iOS &amp; Android apps</li>
-            <li>React Native (uses JS!)</li>
-            <li>Mobile app security basics</li>
+            <li>Privacy-hardened Git configuration</li>
+            <li>JavaScript (up next for interactive tools)</li>
+            <li>Linux command line (<code>bash</code>) basics</li>
+            <li>Python &amp; mobile app security (future)</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- CONTACT SECTION -->
+    <!-- 04. CONTACT SECTION -->
     <section id="contact" class="section container">
-      <h2>Contact</h2>
+      <div class="section-heading">
+        <span class="section-num">04</span>
+        <h2>Let's Connect</h2>
+      </div>
+
       <div class="card contact-card">
-        <p>
-          Want to connect, share a study tip, or check out my code?
-        </p>
+        <div class="contact-copy">
+          <h3>Hiring for entry-level IT, Help Desk, or Networking?</h3>
+          <p>
+            I'm actively learning, reliable on a team, and always glad to talk
+            about entry-level opportunities, study tips, or your first tech project.
+          </p>
+        </div>
         <div class="contact-links">
-          <a href="https://github.com/BrandonJdacoder" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a
+            class="btn btn-primary"
+            href="https://www.linkedin.com/in/brandon-jennings-40610a20a/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Message on LinkedIn
+          </a>
+          <a
+            class="btn btn-secondary"
+            href="https://github.com/BrandonJdacoder"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub Profile
+          </a>
         </div>
       </div>
     </section>
@@ -171,8 +304,9 @@
 
   <!-- FOOTER -->
   <footer class="site-footer">
-    <div class="container">
-      <p>&copy; 2026 Brandon Jennings &bull; Built with HTML &amp; CSS</p>
+    <div class="container footer-inner">
+      <p>&copy; 2026 Brandon Jennings &bull; Built with HTML, CSS &amp; Google's Antigravity AI tool</p>
+      <p class="footer-note">Hosted on GitHub Pages &bull; No tracking scripts</p>
     </div>
   </footer>
 </body>
